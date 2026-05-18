@@ -1,0 +1,22 @@
+==> torch version: 2.0.1+cu117
+==> cudnn version: 8907
+==> Cmd:
+['main.py', '--name', 'our_covid_split_seed101010', '--config_file', 'Config/our_covid_split_val_Ours.yaml', '--gpu', '0', '--train', '--seed', '101010']
+==> args:
+  config_file: Config/our_covid_split_val_Ours.yaml
+  cudnn_deterministic: False
+  gpu: 0
+  milestone: 10
+  missing_ratio: 0.0
+  mode: infill
+  name: our_covid_split_seed101010
+  opts: []
+  output: OUTPUT
+  pred_len: 0
+  sample: 0
+  save_dir: OUTPUT/our_covid_split_seed101010
+  seed: 101010
+  tensorboard: False
+  train: True
+  w_d: 0.0
+  w_v: 0.0

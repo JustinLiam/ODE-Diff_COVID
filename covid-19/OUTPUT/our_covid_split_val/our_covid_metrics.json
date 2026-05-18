@@ -1,0 +1,27 @@
+{
+  "samples_path": "/home/liam/pythonProject/ODE-Diff-main/covid-19/OUTPUT/our_covid_split_val/ddpm_fake_our_covid_split_val_8_cdir_0.0_0.0.npy",
+  "data_dir": "/home/liam/pythonProject/ODE-Diff-main/covid-19/Data/datasets/our_covid_split/val",
+  "factual_raw_csv": "/home/liam/pythonProject/ODE-Diff-main/covid-19/Data/datasets/our_covid_split/val/y_factual_raw.csv",
+  "factual_norm_csv": "/home/liam/pythonProject/ODE-Diff-main/covid-19/Data/datasets/our_covid_split/val/y_factual_norm.csv",
+  "scaler_stats_json": "/home/liam/pythonProject/ODE-Diff-main/covid-19/Data/datasets/our_covid_split/val/scaler_stats.json",
+  "N": 129,
+  "horizon": 30,
+  "num_sample_repeats": 1,
+  "reshaped_stacked_repeats": false,
+  "trajectory_raw": {
+    "rmse": 0.030239872503790555,
+    "mae": 0.02151110296459176,
+    "pearson_r": 0.8258629367137658,
+    "wasserstein_1": 0.011976728828023666
+  },
+  "terminal_raw": {
+    "counterfactual_rmse": 0.03750235150759397,
+    "counterfactual_mae": 0.0291243916806483,
+    "pehe_sqrt_mse": 0.037502351507593956,
+    "ate_true": -0.031423046921894925,
+    "ate_predicted": -0.01998883053257076,
+    "ate_absolute_error": 0.011434216389324164,
+    "tau_convention_note": "tau_hat aligns with ite_terminal: \u03c3(1)\u00b7(y_f\u2212\u0177_cf)+\u03c3(0)\u00b7(\u0177_cf\u2212y_f) where \u03c3(a)=\ud835\udfd9{a_factual=a}."
+  },
+  "repeat_coverage_raw": null
+}

@@ -1,0 +1,4 @@
+{
+    "git.ignoreLimitWarning": true,
+    "specstory.cloudSync.enabled": "always"
+}

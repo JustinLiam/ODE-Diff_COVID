@@ -1,0 +1,26 @@
+{
+  "mode": "dual_potential_outcome",
+  "samples_y0_path": "/home/liam/pythonProject/ODE-Diff-main/covid-19/OUTPUT/our_covid_split_test_a0_seed10_wv0_wd0/ddpm_fake_our_covid_split_test_a0_seed10_wv0_wd0_10_cdir_0.0_0.0.npy",
+  "samples_y1_path": "/home/liam/pythonProject/ODE-Diff-main/covid-19/OUTPUT/our_covid_split_test_a1_seed10_wv0_wd0/ddpm_fake_our_covid_split_test_a1_seed10_wv0_wd0_10_cdir_0.0_0.0.npy",
+  "data_dir": "/home/liam/pythonProject/ODE-Diff-main/covid-19/Data/datasets/our_covid_split/test",
+  "scaler_stats_json": "/home/liam/pythonProject/ODE-Diff-main/covid-19/Data/datasets/our_covid_split/test/scaler_stats.json",
+  "N": 261,
+  "horizon": 30,
+  "num_sample_repeats": 1,
+  "reshaped_stacked_repeats": false,
+  "dual_potential_outcome_raw": {
+    "y0_trajectory_rmse": 0.03936070894216994,
+    "y0_trajectory_mae": 0.028253284665041057,
+    "y1_trajectory_rmse": 0.039377820546828673,
+    "y1_trajectory_mae": 0.027941629331992148,
+    "y0_terminal_rmse": 0.040445268948920116,
+    "y1_terminal_rmse": 0.04570098377215583,
+    "pehe_sqrt_mse_tau": 0.03226808696900365,
+    "ate_true": -0.031929974158065304,
+    "ate_predicted": -0.02292734261973869,
+    "ate_absolute_error": 0.009002631538326613
+  },
+  "notes": {
+    "pehe_vs_terminal_rmse": "In dual-PO mode, PEHE is computed from predicted Y(1)-Y(0), so it is not algebraically tied to terminal counterfactual RMSE."
+  }
+}
