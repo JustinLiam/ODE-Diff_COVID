@@ -1,3 +1,0 @@
-2026-05-18-13-27: {'overall': {'trainable': '406.24K', 'non_trainable': '0', 'total': '406.24K'}, 'model': {'trainable': '406.24K', 'non_trainable': '0', 'total': '406.24K'}}
-2026-05-18-13-27: Begin to sample...
-2026-05-18-13-28: Sampling done, time: 62.20

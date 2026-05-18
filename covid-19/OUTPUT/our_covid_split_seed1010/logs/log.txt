@@ -1,3 +1,0 @@
-2026-05-18-15-52: {'overall': {'trainable': '406.24K', 'non_trainable': '0', 'total': '406.24K'}, 'model': {'trainable': '406.24K', 'non_trainable': '0', 'total': '406.24K'}}
-2026-05-18-15-52: our_covid_split_seed1010: start training...
-2026-05-18-15-53: Training done, time: 32.45

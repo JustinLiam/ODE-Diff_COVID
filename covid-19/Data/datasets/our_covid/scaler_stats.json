@@ -1,6 +1,0 @@
-{
-  "train_min": 1.0728326600232285e-05,
-  "train_max": 0.271433964810975,
-  "horizon": 30,
-  "normalization_formula": "y_norm = clip((y_raw - train_min) / (train_max - train_min + 1e-08), 0.0, 1.0)  \u2014 train_min/train_max fitted on factual training trajectories only"
-}

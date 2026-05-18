@@ -1,0 +1,23 @@
+
+# 忽略 Mac 系统的缓存文件
+.DS_Store
+
+# 忽略本地开发工具和 SpecStory 历史记录
+.vscode/
+.idea/
+.specstory/
+.cursor/
+*.log
+
+# 重点：忽略所有深度学习模型权重文件 (Checkpoints)
+*.pt
+*.pth
+*.pkl
+**/Checkpoints/
+
+# 重点：忽略所有数据集和输出的大型 numpy 矩阵、日志文件
+*.csv
+*.npy
+*.txt
+**/Data/datasets/
+**/OUTPUT/
